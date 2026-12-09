@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nova_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✦ NOVA UNLOCK"
+            android:textColor="@color/nova_accent"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Fingerprint &amp; Face Unlock for Windows PC"
+            android:textColor="@color/nova_muted"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@color/nova_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/pcNameTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No PC Paired Yet"
+                android:textColor="@color/nova_text"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/statusTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Scan QR code to pair"
+                android:textColor="@color/nova_accent"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/detailsTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text=""
+                android:textColor="@color/nova_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Connection Mode"
+            android:textColor="@color/nova_text"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/transportGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/radioWifi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="Nearby Wi-Fi"
+                android:textColor="@color/nova_text" />
+
+            <RadioButton
+                android:id="@+id/radioBt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Bluetooth"
+                android:textColor="@color/nova_text" />
+        </RadioGroup>
+
+        <Switch
+            android:id="@+id/faceSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:checked="true"
+            android:text="Allow Face Unlock (Class 2 compatibility)"
+            android:textColor="@color/nova_text" />
+
+        <Button
+            android:id="@+id/unlockBtn"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/nova_primary"
+            android:text="🔓 Unlock PC (Fingerprint / Face)"
+            android:textAllCaps="false"
+            android:textColor="@color/nova_text"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/lockBtn"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/nova_secondary"
+            android:text="🔒 Lock PC"
+            android:textAllCaps="false"
+            android:textColor="@color/nova_text"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/pairBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/nova_secondary"
+            android:text="📷 Pair New PC (Scan QR Code)"
+            android:textAllCaps="false"
+            android:textColor="@color/nova_text" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/discoverBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/nova_card"
+                android:text="Find PC on Wi-Fi"
+                android:textAllCaps="false"
+                android:textColor="@color/nova_text" />
+
+            <Button
+                android:id="@+id/btPickBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/nova_card"
+                android:text="Pick Bluetooth PC"
+                android:textAllCaps="false"
+                android:textColor="@color/nova_text" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/unpairBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/nova_danger"
+            android:text="Unpair PC"
+            android:textAllCaps="false"
+            android:textColor="@color/nova_text" />
+
+    </LinearLayout>
+</ScrollView>
